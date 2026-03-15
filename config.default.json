@@ -1,0 +1,20 @@
+{
+  "orderBookPosition": 3,
+  "minBestBidUsd": 4000,
+  "minDaysToExpiration": 9,
+  "minVolumeAllTime": 10000,
+  "minVolume24h": 0,
+  "onlyPointsMarkets": true,
+  "tradeBothSides": false,
+  "degenMode": false,
+  "minBidPriceCents": 0,
+  "maxBidPriceCents": 100,
+  "orderAmountUsd": 100,
+  "pollIntervalMs": 7000,
+  "categories": [
+    "all"
+  ],
+  "markets": {},
+  "blacklist": [
+  ]
+}

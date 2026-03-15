@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:/predicfun/predict-mm/packages/server\" && npx tsc --noEmit 2>&1 | head -30)",
+      "Bash(npx tsc:*)",
+      "WebSearch"
+    ]
+  }
+}
